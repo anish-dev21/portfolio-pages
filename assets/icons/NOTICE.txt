@@ -1,0 +1,5 @@
+Technology icons are sourced from Simple Icons (CC0-1.0) and Devicon (MIT).
+Individual brands retain their trademarks.
+
+https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md
+https://github.com/devicons/devicon

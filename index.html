@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en" id="top">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Anish Biswas studies data science at TU Braunschweig and develops anomaly detection for industrial sensor data at AGCO/Fendt." data-de-content="Anish Biswas studiert Data Science an der TU Braunschweig und entwickelt bei AGCO/Fendt Verfahren zur Anomalieerkennung in industriellen Sensordaten.">
+  <title data-de="Anish Biswas | Industrielle Datenanalyse">Anish Biswas | Industrial Data Science</title>
+  <link rel="canonical" href="https://anishbiswas.de/">
+  <link rel="alternate" hreflang="en" href="https://anishbiswas.de/?lang=en">
+  <link rel="alternate" hreflang="de" href="https://anishbiswas.de/?lang=de">
+  <link rel="alternate" hreflang="x-default" href="https://anishbiswas.de/">
+  <link rel="icon" href="assets/favicon.svg?v=5" type="image/svg+xml">
+  <script>
+    try {
+      if (localStorage.getItem('portfolio-theme') === 'dark') document.documentElement.dataset.theme = 'dark';
+    } catch {
+      // Light remains the default when storage is unavailable.
+    }
+  </script>
+  <link rel="stylesheet" href="./styles.css?v=intro17">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Anish Biswas | Industrial Data Science">
+  <meta property="og:description" content="Time series analysis, industrial anomaly detection, and selected projects by Anish Biswas.">
+  <meta property="og:url" content="https://anishbiswas.de/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Anish Biswas | Industrial Data Science">
+  <meta name="twitter:description" content="Time series analysis, industrial anomaly detection, and selected projects by Anish Biswas.">
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Person","name":"Anish Biswas","url":"https://anishbiswas.de/","address":{"@type":"PostalAddress","addressLocality":"Braunschweig","addressCountry":"DE"},"sameAs":["https://github.com/anish-dev21","https://www.linkedin.com/in/anish-dev21/"]}
+  </script>
+  <script type="module" src="./main.js?v=intro15"></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-de="Zum Inhalt">Skip to content</a>
+  <header class="site-header">
+    <div class="shell bar portfolio-bar">
+      <a class="mark" href="#top" aria-label="Anish Biswas, back to top" data-de-label="Anish Biswas, zum Seitenanfang"><svg class="developer-mark" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <circle cx="12" cy="12" r="1" />
+  <path d="M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5" />
+  <path d="M15.7 15.7c4.52-4.54 6.54-9.87 4.5-11.9-2.03-2.04-7.36-.02-11.9 4.5-4.52 4.54-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5" />
+</svg><span>Anish Biswas</span></a><nav aria-label="Portfolio" data-section-nav="" data-de-label="Abschnitte">
+        <a href="#about" data-de="Über mich">About</a>
+        <a href="#experience" data-de="Erfahrung">Experience</a>
+        <a href="#education" data-de="Studium">Education</a>
+        <a href="#summer-schools" data-de="Sommerschulen">Summer schools</a>
+        <a href="#projects" data-de="Projekte">Projects</a>
+        <a href="#publications" data-de="Publikationen">Publications</a>
+        <a href="#hackathons" data-de="Veranstaltungen">Hackathons &amp; events</a>
+        <a href="#languages" data-de="Sprachen">Languages</a>
+        <a href="#interests" data-de="Interessen">Interests</a>
+        <a href="#contact" data-de="Kontakt">Contact</a>
+      </nav>
+    <div class="header-tools"><a class="header-cv" href="assets/CV_Anish_Biswas_EN.pdf" download data-cv-download aria-label="Download CV" data-de-label="Lebenslauf herunterladen"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-4-4 4 4 4-4M5 16v4h14v-4"/></svg><span data-de="Lebenslauf">CV</span></a><div class="language" role="group" aria-label="Language" data-de-label="Sprache"><button type="button" lang="en" data-lang="en" aria-pressed="true" aria-label="EN: English" data-de-label="EN: Englisch">EN</button><span aria-hidden="true">|</span><button type="button" lang="de" data-lang="de" aria-pressed="false" aria-label="DE: German" data-de-label="DE: Deutsch">DE</button></div><button class="theme-toggle" type="button" aria-label="Dark mode" data-de-label="Dunkelmodus" aria-pressed="false" hidden>
+      <svg class="theme-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 13.35A9 9 0 0 1 10.65 3.1a9 9 0 1 0 10.25 10.25Z"/></svg>
+      <svg class="theme-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+    </button></div></div>
+  </header>
+  <main class="shell" id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="headline">
+      <p class="identity"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11s-7-6-7-11a7 7 0 1 1 14 0z M12 7a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></svg><span data-de="Braunschweig, Deutschland">Braunschweig, Germany</span></p>
+      <p class="location-path" data-de="In Kolkata geboren · in Augsburg gelebt · heute in Braunschweig">Born in Kolkata · lived in Augsburg · now in Braunschweig</p>
+      <h1 id="headline"><span data-de="Hey, hier ist Anish">Hey, Anish here</span><span aria-hidden="true">.</span></h1>
+      <p class="hero-tagline"><span class="intro-text" data-de="KI/ML | Data Science | Softwareentwicklung">AI/ML | Data Science | Software Development</span><span class="intro-typing" aria-hidden="true"></span></p>
+      <p class="intro" data-de="Ich studiere Data Science im Master an der TU Braunschweig. Bei AGCO entwickle ich Echtzeit-Analysesysteme, mit denen Produktionsteams ungewöhnliches Maschinenverhalten und Anomalien früh erkennen können. So unterstütze ich die vorausschauende Wartung.">I’m a Data Science master’s student at TU Braunschweig. At AGCO, I build real-time analytic systems that help production teams detect unusual machine behavior and anomalies early to support predictive maintenance.</p>
+      <figure class="portrait-frame">
+        <img class="portrait" src="assets/profile.jpg" width="224" height="224" alt="Portrait of Anish Biswas" data-de-alt="Porträt von Anish Biswas" loading="eager">
+      </figure>
+      <div class="actions">
+        <a class="button primary" href="#projects"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h4l3-7 5 14 3-7h5"/></svg><span data-de="Meine Projekte">See my work</span></a>
+        <a class="button" href="#contact"><span data-de="Kontakt">Get in touch</span><span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <section id="about">
+      <h2 data-de="Über mich">About me</h2>
+      <div class="prose about-copy">
+        <p data-de="Was verrät eine Maschine, bevor im Betrieb etwas auffällig wird? Dieser Frage bin ich in meiner Bachelorarbeit mit hochfrequenten Sensordaten aus einem gasbeheizten Härteprozess nachgegangen. Mein Studium der International Information Systems an der Technischen Hochschule Augsburg hat mir dafür den Blick für das Zusammenspiel von Daten, Software und betrieblichen Abläufen geschärft.">What can a machine tell you before something goes wrong? I explored that question in my bachelor’s thesis using high-frequency sensor data from a gas-fired hardening process. Studying International Information Systems at Technische Hochschule Augsburg taught me to see how data, software, and the processes they support fit together.</p>
+        <p data-de="Neue Themen erkunde ich am liebsten, indem ich mit anderen etwas baue. Bei Sommerschulen und Hackathons habe ich so Quantentechnologien, Cybersicherheit und angewandtes maschinelles Lernen praktisch kennengelernt.">My favourite way to explore a new field is to build something with other people. Summer schools and hackathons have given me a chance to do that with quantum technologies, cybersecurity, and applied machine learning.</p>
+      </div>
+    </section>
+    <section id="experience">
+      <h2 data-de="Berufserfahrung">Experience</h2>
+      <div class="employer">
+        <img src="assets/agco.jpg" width="48" height="48" alt="" loading="lazy">
+        <div><h3><a href="https://www.agcocorp.com/us/en/home.html">AGCO Corporation ↗</a></h3><p data-de="Marktoberdorf, Bayern · Hybrid">Marktoberdorf, Bavaria · Hybrid</p><a href="https://www.fendt.com/de/">Fendt ↗</a></div>
+      </div>
+      <ol class="timeline prose">
+        <li><p class="period" data-de="Dez. 2025 – heute">Dec 2025 – Present</p><h3 data-de="Werkstudent, Industrial Cloud">Working Student, Industrial Cloud</h3><p data-de="Ich entwickle das Anomalieerkennungssystem aus meiner Bachelorarbeit für den Einsatz in der laufenden Produktion weiter und verbessere die Echtzeitverarbeitung, Erkennungsgenauigkeit und Zuverlässigkeit.">I’m developing my thesis anomaly detection system for real-time production deployment and improving its processing, detection accuracy, and reliability.</p></li>
+        <li><p class="period" data-de="Aug. – Nov. 2025">Aug – Nov 2025</p><h3 data-de="Bachelorarbeit">Bachelor’s Thesis Student</h3><p class="org">AGCO / TH Augsburg</p><p data-de="Ich entwickelte ein statistisches Verfahren zur Früherkennung in hochfrequenten Sensordaten. Dazu verglich ich Z-Score und MAD, modellierte Referenzwerte für unterschiedliche Betriebszustände und prüfte eine zeitlich geschichtete Datenreduktion anhand realer Produktionsdaten.">Developed a statistical framework for early detection in high-frequency sensor data. Compared Z-score and MAD, built context-sensitive baselines, and evaluated time-stratified data reduction on real production data.</p></li>
+        <li><p class="period" data-de="März – Aug. 2025">Mar – Aug 2025</p><h3 data-de="Werkstudent, Industrial Cloud">Working Student, Industrial Cloud</h3><p data-de="Ich stellte ein interaktives Dashboard zur Überwachung von 98 Sensoren mit Docker und OpenShift bereit. Ich optimierte SQL-Abfragen, partitionierte Datensätze, ermöglichte Vergleiche zwischen Datensätzen und richtete reproduzierbare Deployments für modulare Dienste mit Python, Flask und React ein.">Deployed an interactive dashboard monitoring 98 sensors using Docker and OpenShift. Tuned SQL queries, partitioned datasets, enabled comparisons across datasets, and set up reproducible deployments for modular Python, Flask, and React services.</p></li>
+        <li><p class="period" data-de="Sept. 2024 – Feb. 2025">Sep 2024 – Feb 2025</p><h3 data-de="Praktikum, Industrial Cloud · Predictive Maintenance">Industrial Cloud · Predictive Maintenance Intern</h3><p data-de="Ich entwickelte eine Full-Stack-Plattform zur Echtzeitüberwachung von Sensordaten mit React, Flask, MSSQL und Plotly. Für mehr als zehn Millionen Datenpunkte setzte ich LTTB-Downsampling ein und ergänzte eine Datumsauswahl, dynamisches Resampling und schnelle Abfragen für die Überwachung von Produktionskennzahlen.">Built a full-stack platform for real-time sensor monitoring with React, Flask, MSSQL, and Plotly. Used LTTB downsampling for over 10 million data points and added calendar-based time selection, dynamic resampling, and responsive queries for production KPI monitoring.</p></li>
+        </ol>
+      <div class="employer">
+        <img src="assets/betapharm.jpg" width="48" height="48" alt="" loading="lazy">
+        <div><h3><a href="https://www.betacare.de/impressum">betapharm Arzneimittel GmbH ↗</a></h3><p data-de="Augsburg, Bayern">Augsburg, Bavaria</p></div>
+      </div>
+      <ol class="timeline prose">
+        <li><p class="period" data-de="Sept. 2023 – Aug. 2024">Sep 2023 – Aug 2024</p><h3 data-de="Werkstudent, Qualitätsmanagement">Working Student, Quality Management</h3><p data-de="Ich analysierte pharmazeutische Qualitätsdaten in Excel, unterstützte Freigabeentscheidungen und prüfte Qualitätsdokumente anhand europäischer Vorgaben. Zudem wirkte ich bei der Dokumentenverwaltung und der Erstellung von Qualitätsberichten mit.">Analyzed pharmaceutical quality data in Excel to support release decisions, checked quality documentation against European guidelines, and helped manage documents and prepare quality reports.</p></li>
+      </ol>
+      <div class="employer">
+        <img src="assets/deutsche-post-dhl.jpg" width="48" height="48" alt="" loading="lazy">
+        <div><h3><a href="https://www.deutschepost.de/de.html">Deutsche Post und DHL ↗</a></h3><p data-de="Augsburg, Bayern · Vor Ort">Augsburg, Bavaria · On-site</p></div>
+      </div>
+      <ol class="timeline prose">
+        <li><p class="period" data-de="Feb. – Mai 2023">Feb – May 2023</p><h3 data-de="Werkstudent, Briefsortierung">Working Student, Mail Sorting</h3><p data-de="Ich sortierte Großbriefe, ordnete gefüllte Sortierfächer und Behälter zu und versah die Behälter mit den Kennzeichnungen für die Weiterverteilung.">Sorted large-format letters, categorized filled sorting compartments and bins, and prepared and labeled containers for onward distribution.</p></li>
+      </ol>
+    </section>
+    <section id="education">
+      <h2><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z M6 11v6c3 2 9 2 12 0v-6 M22 9v7"/></svg><span data-de="Studium">Education</span></h2>
+      <div class="education-grid">
+        <article class="education-card">
+          <div class="school"><img src="assets/tu-braunschweig.jpg" width="52" height="52" alt="" loading="lazy"><div><p>Technische Universität Braunschweig</p><p class="period" data-de="Apr. 2026 – voraussichtlich Sept. 2028">Apr 2026 – expected Sep 2028</p></div></div>
+          <h3>M.Sc. Data Science</h3>
+          <p data-de="Der interdisziplinäre Studiengang verbindet Mathematik und Informatik mit maschinellem Lernen, Datenanalyse und der Verarbeitung großer Datenmengen.">This interdisciplinary programme combines mathematics and computer science with machine learning, data analysis, and large-scale data processing.</p>
+          <a href="https://www.tu-braunschweig.de/en/degree-programmes/data-science-master">TU Braunschweig ↗</a>
+        </article>
+        <article class="education-card">
+          <div class="school"><img src="assets/th-augsburg.jpg" width="52" height="52" alt="" loading="lazy"><div><p>Technische Hochschule Augsburg</p><p class="period" data-de="Okt. 2022 – März 2026">Oct 2022 – Mar 2026</p></div></div>
+          <h3>B.Sc. International Information Systems</h3>
+          <p data-de="Der Studiengang verbindet Informatik und Betriebswirtschaft. Er vermittelt, wie Softwareentwicklung, Datenbanken und Datenanalyse zur Gestaltung betrieblicher Informationssysteme beitragen.">This programme combines computer science and business, covering software development, databases, and data analysis in the design of business information systems.</p>
+          <a href="https://www.tha.de/en/university/faculties/computer-science/study-program/international-international-information-systems-bsc">TH Augsburg ↗</a>
+        </article>
+        <article class="education-card">
+          <div class="school"><img src="assets/snu.png" width="52" height="52" alt="" loading="lazy"><div><p>Sister Nivedita University</p><p class="period" data-de="Kolkata · Sept. 2020 – Sept. 2022">Kolkata · Sep 2020 – Sep 2022</p></div></div>
+          <h3 data-de="B.Tech. Computer Engineering · erste zwei Studienjahre">B.Tech. Computer Engineering · first two years</h3>
+          <p data-de="Grundlagen in Datenstrukturen, Algorithmen, Betriebssystemen und Datenbanken. Anschließend wechselte ich an die Technische Hochschule Augsburg, um International Information Systems zu studieren.">Completed foundational coursework in data structures, algorithms, operating systems, and databases, then transferred to Technische Hochschule Augsburg to study International Information Systems.</p>
+          <a href="https://snuniv.ac.in/" data-de="Zur Sister Nivedita University ↗">Sister Nivedita University ↗</a>
+        </article>
+        <article class="education-card">
+          <div class="school"><img src="assets/wgs.png" width="52" height="52" alt="" loading="lazy"><div><p>Welland Gouldsmith School</p><p class="period">Kolkata · 2008 – 2020</p></div></div>
+          <h3 data-de="ISC-Schulabschluss · Naturwissenschaften">ISC · Science</h3>
+          <p data-de="Englischsprachiger Unterricht nach dem ICSE-/ISC-Lehrplan. Mitglied von Red House (Hart): Quizwettbewerbe, Basketball und Schulparade.">English-medium schooling following the ICSE and ISC curricula. Red House (Hart) member, with inter-house quizzes, basketball, and march past.</p>
+          <a href="https://www.wgskolkata.com/" data-de="Zur Welland Gouldsmith School ↗">Welland Gouldsmith School ↗</a>
+        </article>
+      </div>
+    </section>
+    <section id="summer-schools">
+      <h2 data-de="Sommerschulen">Summer schools</h2>
+      <div class="education-grid">
+        <article class="education-card">
+          <div class="school">
+            <img src="assets/fh-technikum-wien.svg" width="52" height="52" alt="" loading="lazy">
+            <div><p>FH Technikum Wien</p><p class="period" data-de="Wien · Aug. 2025">Vienna · Aug 2025</p></div>
+          </div>
+          <h3 data-de="Quantentechnologien · QUTE2025">Quantum Technologies · QUTE2025</h3>
+          <p data-de="Ich programmierte Quantenschaltungen mit Qiskit und experimentierte mit Bloch-Kugeln, Verschränkung, Quantengattern, Simulatoren und Quantenteleportation.">Programmed quantum circuits with Qiskit and experimented with Bloch spheres, entanglement, gates, simulators, and teleportation.</p>
+          <p data-de="Die Vorträge reichten von Quantenphotonik und Nanodrähten bis zu Quantenkryptografie, Quantenkontrolle, Atomchips und Quanteninterferometrie. In Industriesitzungen stellten unter anderem Microsoft und Aricoma Anwendungsfälle vor.">Talks covered quantum photonics, nanowire engineering, cryptography, quantum control, atom chips, and interferometry. Industry sessions with Microsoft and Aricoma explored applications of quantum technologies.</p>
+          <ul class="tags"><li>Qiskit</li><li data-de="Quantenprogrammierung">Quantum programming</li></ul>
+          <a href="https://www.technikum-wien.at/en/qute2025/" data-de="Programm der FH Technikum Wien ↗">Programme at FH Technikum Wien ↗</a>
+        </article>
+        <article class="education-card">
+          <div class="school">
+            <img src="assets/em-normandie.png" width="52" height="52" alt="" loading="lazy">
+            <div><p>EM Normandie Business School</p><p class="period" data-de="Caen · Juli 2024">Caen · Jul 2024</p></div>
+          </div>
+          <h3>Cyber Resilience for Future Leaders</h3>
+          <p data-de="Ich beschäftigte mich mit der Bewertung von Cyberrisiken, dem menschlichen Faktor in der Cybersicherheit und der Frage, wie Organisationen ihre Widerstandsfähigkeit gegenüber digitalen Bedrohungen stärken können.">Studied cyber risk assessment, human factors in cybersecurity, and how organizations can strengthen their resilience to digital threats.</p>
+          <ul class="tags"><li data-de="Cyberrisikomanagement">Cyber risk management</li><li data-de="Risikobewertung">Risk assessment</li></ul>
+          <a href="https://www.em-normandie.com/actualites/etudiants-francais-et-internationaux-participez-aux-summer-schools-em-normandie" data-de="Sommerschulen der EM Normandie ↗">EM Normandie summer schools ↗</a>
+        </article>
+      </div>
+    </section>
+    <section id="projects">
+      <h2 data-de="Projekte, an denen ich mitgewirkt habe">Projects I worked on</h2>
+      <div class="projects">
+        <article class="card"><h3 data-de="THA-Chatbot">THA Chatbot</h3><p data-de="Ein zweisprachiger Chatbot, der bei der Suche nach Hochschulinformationen hilft.">A bilingual chatbot for finding university information.</p><ul class="tags"><li><img src="assets/icons/rasa.svg" width="14" height="14" alt="" loading="lazy"><span>Rasa</span></li><li>RAG</li><li><img src="assets/icons/langchain.svg" width="14" height="14" alt="" loading="lazy"><span>LangChain</span></li><li><img src="assets/icons/ollama.svg" width="14" height="14" alt="" loading="lazy"><span>Ollama</span></li><li><img src="assets/icons/streamlit.svg" width="14" height="14" alt="" loading="lazy"><span>Streamlit</span></li></ul><!-- TODO: Replace the GitHub profile URL with the THA Chatbot repository URL. --><a href="https://github.com/anish-dev21" data-de="GitHub-Profil ↗">GitHub profile ↗</a></article>
+        <article class="card"><h3 data-de="FIFA-Datenanalyse">FIFA Data Analytics</h3><p data-de="Spielerbewertungen mit Entscheidungsbäumen und Random Forests vorhersagen und den Einfluss einzelner Merkmale untersuchen.">Predicted player ratings with decision trees and random forests, then examined feature importance.</p><ul class="tags"><li><img src="assets/icons/python.svg" width="14" height="14" alt="" loading="lazy"><span>Python</span></li><li><img src="assets/icons/scikitlearn.svg" width="14" height="14" alt="" loading="lazy"><span>Scikit-learn</span></li></ul><!-- TODO: Verify the exact GitHub repository name. --><a href="https://github.com/anish-dev21/FIFA_Data_Analytics" data-de="FIFA-Repository ↗">FIFA repository ↗</a></article>
+        <article class="card"><h3 data-de="intelliJent">intelliJent</h3><p data-de="Ein KI-gestütztes IntelliJ-Plugin für Refactoring und Fehlererkennung, entwickelt beim hackaTUM 2024.">An AI-driven IntelliJ plugin for refactoring and bug detection, built at hackaTUM ’24.</p><ul class="tags"><li>Java Swing</li><li><img src="assets/icons/python.svg" width="14" height="14" alt="" loading="lazy"><span>Python</span></li><li><img src="assets/icons/flask.svg" width="14" height="14" alt="" loading="lazy"><span>Flask</span></li></ul><a href="https://github.com/anish-dev21/intelliJent-hackaTUM24" data-de="intelliJent-Repository ↗">intelliJent repository ↗</a></article>
+        <article class="card"><h3 data-de="E-Auto-Empfehlungs-Chatbot">E-Car Recommendation Chatbot</h3><p data-de="Ein Empfehlungssystem für Elektroautos, entwickelt beim Makeathon 2024 mit TUM, Salesforce und Mercedes-Benz.">An EV recommender built at Makeathon ’24 with TUM, Salesforce, and Mercedes-Benz.</p><ul class="tags"><li><img src="assets/icons/rasa.svg" width="14" height="14" alt="" loading="lazy"><span>Rasa</span></li><li><img src="assets/icons/python.svg" width="14" height="14" alt="" loading="lazy"><span>Python</span></li><li>Tkinter</li></ul><!-- TODO: Verify the exact GitHub repository name. --><a href="https://github.com/anish-dev21/DevAux_Salesforce_x_Mercedes_TUM" data-de="E-Auto-Repository ↗">E-Car repository ↗</a></article>
+      </div>
+      <div class="section-subgroup" id="skills">
+        <h3 data-de="Kenntnisse">Skills</h3>
+        <dl class="skills prose">
+          <div class="skill-group tone-blue"><dt><span class="section-icon tone-blue"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 16 4-4-4-4" />
+  <path d="m6 8-4 4 4 4" />
+  <path d="m14.5 4-5 16" /></svg></span><span data-de="Sprachen">Languages</span></dt><dd><ul class="tags"><li><img src="assets/icons/python.svg" width="14" height="14" alt="" loading="lazy"><span>Python</span></li><li><img src="assets/icons/java.svg" width="14" height="14" alt="" loading="lazy"><span>Java</span></li><li><img src="assets/icons/r.svg" width="14" height="14" alt="" loading="lazy"><span>R</span></li><li><img src="assets/icons/postgresql.svg" width="14" height="14" alt="" loading="lazy"><span>SQL (PostgreSQL, MSSQL)</span></li><li><img src="assets/icons/javascript.svg" width="14" height="14" alt="" loading="lazy"><span>JavaScript</span></li><li><img src="assets/icons/html5.svg" width="14" height="14" alt="" loading="lazy"><span>HTML/CSS</span></li><li>SAP ABAP</li><li><img src="assets/icons/latex.svg" width="14" height="14" alt="" loading="lazy"><span>LaTeX</span></li></ul></dd></div>
+          <div class="skill-group tone-teal"><dt><span class="section-icon tone-teal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16v5" />
+  <path d="M16 14.639V21" />
+  <path d="M20 10.656V21" />
+  <path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15" />
+  <path d="M4 18.463V21" />
+  <path d="M8 14.656V21" /></svg></span><span data-de="Datenanalyse &amp; ML">Data &amp; ML</span></dt><dd><ul class="tags"><li data-de="Zeitreihenanalyse">Time series analysis</li><li data-de="Statistische Anomalieerkennung">Statistical anomaly detection</li><li data-de="Explorative Datenanalyse">EDA</li><li data-de="Feature Engineering">Feature engineering</li><li data-de="Erkennung von Strukturbrüchen">Change-point detection</li></ul></dd></div>
+          <div class="skill-group tone-purple"><dt><span class="section-icon tone-purple"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v16" />
+  <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg></span><span data-de="Bibliotheken">Libraries</span></dt><dd><ul class="tags"><li><img src="assets/icons/numpy.svg" width="14" height="14" alt="" loading="lazy"><span>NumPy</span></li><li><img src="assets/icons/pandas.svg" width="14" height="14" alt="" loading="lazy"><span>Pandas</span></li><li><img src="assets/icons/scikitlearn.svg" width="14" height="14" alt="" loading="lazy"><span>Scikit-learn</span></li><li><img src="assets/icons/tensorflow.svg" width="14" height="14" alt="" loading="lazy"><span>TensorFlow</span></li><li><img src="assets/icons/keras.svg" width="14" height="14" alt="" loading="lazy"><span>Keras</span></li><li><img src="assets/icons/flask.svg" width="14" height="14" alt="" loading="lazy"><span>Flask</span></li><li><img src="assets/icons/plotly.svg" width="14" height="14" alt="" loading="lazy"><span>Dash</span></li><li><img src="assets/icons/react.svg" width="14" height="14" alt="" loading="lazy"><span>React</span></li><li><img src="assets/icons/rasa.svg" width="14" height="14" alt="" loading="lazy"><span>Rasa</span></li><li><img src="assets/icons/plotly.svg" width="14" height="14" alt="" loading="lazy"><span>Plotly</span></li><li><img src="assets/icons/matplotlib.svg" width="14" height="14" alt="" loading="lazy"><span>Matplotlib</span></li><li><img src="assets/icons/python.svg" width="14" height="14" alt="" loading="lazy"><span>Seaborn</span></li></ul></dd></div>
+          <div class="skill-group tone-amber"><dt><span class="section-icon tone-amber"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" /></svg></span><span data-de="Werkzeuge">Tools</span></dt><dd><ul class="tags"><li><img src="assets/icons/docker.svg" width="14" height="14" alt="" loading="lazy"><span>Docker</span></li><li><img src="assets/icons/redhatopenshift.svg" width="14" height="14" alt="" loading="lazy"><span>OpenShift</span></li><li><img src="assets/icons/git.svg" width="14" height="14" alt="" loading="lazy"><span>Git</span></li><li><img src="assets/icons/postman.svg" width="14" height="14" alt="" loading="lazy"><span>Postman</span></li><li><img src="assets/icons/jupyter.svg" width="14" height="14" alt="" loading="lazy"><span>Jupyter</span></li><li><img src="assets/icons/vscode.svg" width="14" height="14" alt="" loading="lazy"><span>VS Code</span></li><li><img src="assets/icons/intellijidea.svg" width="14" height="14" alt="" loading="lazy"><span>IntelliJ</span></li></ul></dd></div>
+        </dl>
+      </div>
+      <p class="project-motto"><code>🛠️ Build(); 📈 Analyze(); 👨‍💻 Persist(); ♾️ Repeat();</code></p>
+    </section>
+    <section id="publications">
+      <h2 data-de="Publikationen">Publications</h2>
+      <article class="education-card publication-card prose">
+        <p class="period">OPUS Bibliothek · Technische Hochschule Augsburg · 2026</p>
+        <h3 lang="en">Time Series Analysis for Early Detection of Operational Irregularities in a Gas-Fired Material Hardening Facility Using Sensor Data</h3>
+        <p data-de="Ich analysierte Sensorzeitreihen einer gasbeheizten Härteanlage, um betriebliche Auffälligkeiten früh zu erkennen. Dazu verglich ich statistische Erkennungsverfahren und entwickelte ein Konzept zur Visualisierung, Analyse und Überwachung historischer Sensordaten. Ziel war es, die vorausschauende Wartung zu unterstützen und ungeplante Stillstände, Qualitätseinbußen sowie unnötigen Energieverbrauch zu verringern.">I analyzed sensor time series from a gas-fired material hardening facility to detect operational irregularities early. I evaluated statistical detection methods and developed a framework for visualizing, analyzing, and monitoring historical sensor data. The goal was to support predictive maintenance and reduce unplanned downtime, quality losses, and energy waste.</p>
+        <a href="https://opus4.kobv.de/opus4-hs-augsburg/frontdoor/index/index/docId/3107" data-de="Publikation in OPUS ansehen ↗">View publication in OPUS ↗</a>
+      </article>
+    </section>
+    <section id="hackathons">
+      <h2 data-de="Hackathons und Veranstaltungen">Hackathons &amp; events</h2>
+      <div class="events-grid">
+        <article class="event-card">
+          <div class="event-art event-art--start" aria-hidden="true">
+            <svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 47 20 24l8 13 10-21 19 31H7zM20 24l4 15 4-2m10-21 3 21 5-7"/><path d="M13 16h8m-4-4v8"/></svg>
+          </div>
+          <div class="event-copy">
+            <p class="period" data-de="St. Gallen, Schweiz">St. Gallen, Switzerland</p>
+            <h3>START Hack</h3>
+            <p data-de="Teilnahme am Hackathon von START Global in St. Gallen.">Took part in START Global’s hackathon in St. Gallen.</p>
+            <a href="https://www.startglobal.org/start-hack" data-de="Veranstaltung bei START Global ↗">Event at START Global ↗</a>
+          </div>
+        </article>
+        <article class="event-card">
+          <div class="event-art event-art--make" aria-hidden="true">
+            <svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16h40v26H30L19 51v-9h-7zM27 29h10m-5-5v10"/><path d="M43 24h3m-3 5h3m-3 5h3"/></svg>
+          </div>
+          <div class="event-copy">
+            <p class="period" data-de="München · Mai 2024">Munich · May 2024</p>
+            <h3>TUM.ai Makeathon</h3>
+            <p data-de="Im Team entwickelten wir mit Rasa einen Chatbot, der passende Mercedes-Benz Elektroautos empfiehlt.">Built a Rasa chatbot with my team to recommend Mercedes-Benz electric vehicles based on user preferences.</p>
+            <a href="https://makeathon.tum-ai.com/" data-de="Veranstaltung bei TUM.ai ↗">Event at TUM.ai ↗</a>
+          </div>
+        </article>
+        <article class="event-card">
+          <div class="event-art event-art--tum" aria-hidden="true">
+            <svg width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="12" width="48" height="40" rx="5"/><path d="M8 21h48M22 30l-6 6 6 6m20-12 6 6-6 6m-7-14-6 16"/></svg>
+          </div>
+          <div class="event-copy">
+            <p class="period" data-de="München · Nov. 2024">Munich · Nov 2024</p>
+            <h3>hackaTUM</h3>
+            <p data-de="Für die JetBrains-Challenge entwickelten wir intelliJent, ein IntelliJ-Plugin für KI-gestütztes Refactoring und Fehlererkennung.">Built intelliJent for the JetBrains challenge, an IntelliJ plugin for AI-assisted refactoring and bug detection.</p>
+            <a href="https://hack.tum.de/" data-de="Offizielle hackaTUM-Seite ↗">Official hackaTUM site ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="languages">
+      <h2 class="illustrated-heading"><span class="section-icon tone-blue"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" /></svg></span><span data-de="Sprachen">Languages</span></h2>
+      <div class="language-group tone-teal">
+        <h3 class="illustrated-heading"><span class="section-icon tone-teal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></svg></span><span data-de="Deutsch">German</span></h3>
+        <div class="education-grid">
+          <article class="education-card">
+            <div class="school"><img src="assets/goethe-institut.svg" width="52" height="52" alt="" loading="lazy"><div><p>Goethe-Institut Kolkata · Max Mueller Bhavan</p><p class="period" data-de="Aug. 2020 – Mai 2022">Aug 2020 – May 2022</p></div></div>
+            <h4>Goethe-Zertifikat A1–B2</h4>
+            <p data-de="Am Max Mueller Bhavan in der Park Street in Kolkata habe ich Deutsch gelernt und die Goethe-Zertifikate A1, A2, B1 und B2 erworben.">I studied German at Max Mueller Bhavan on Park Street in Kolkata and earned the Goethe certificates for A1, A2, B1, and B2.</p>
+
+            <a href="https://www.goethe.de/ins/in/en/sta/kol.html">Goethe-Institut Kolkata ↗</a>
+          </article>
+          <article class="education-card">
+            <div class="school"><img src="assets/th-augsburg.jpg" width="52" height="52" alt="" loading="lazy"><div><p>Technische Hochschule Augsburg</p><p class="period">International Information Systems</p></div></div>
+            <h4 data-de="Deutsch bis C1.2">German through C1.2</h4>
+            <p data-de="Im Bachelorstudiengang International Information Systems habe ich meine Deutschkenntnisse bis zur Stufe C1.2 vertieft.">I continued my German studies through C1.2 as part of the International Information Systems bachelor’s programme.</p>
+            <a href="https://www.tha.de/en/university/faculties/computer-science/study-program/international-international-information-systems-bsc" data-de="Sprachkurse im IIS-Studiengang ↗">Language study in the IIS programme ↗</a>
+          </article>
+        </div>
+      </div>
+      <div class="language-group prose tone-purple">
+        <h3 class="illustrated-heading"><span class="section-icon tone-purple"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v16" />
+  <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg></span><span data-de="Englisch">English</span></h3>
+        <article class="education-card">
+          <h4>International English Language Testing System (IELTS)</h4>
+          <p class="period" data-de="IELTS Academic · Kolkata, Indien · Juli 2021">IELTS Academic · Kolkata, India · Jul 2021</p>
+          <p data-de="Ein weltweit anerkannter Englischtest mit vier Komponenten, die jeweils auf einer Skala von 0 bis 9 bewertet werden.">A globally recognized English proficiency test with four components, each scored on a 0-9 band scale.</p>
+          <a href="https://ieltsidpindia.com/">IDP IELTS India ↗</a>
+        </article>
+      </div>
+      <ul class="tags native-languages"><li data-de="Bengali · Muttersprache">Bengali · Native</li><li data-de="Hindi · Muttersprache">Hindi · Native</li></ul>
+    </section>
+    <section id="interests">
+      <h2 class="illustrated-heading"><span class="section-icon tone-purple"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.9 8.1-2.1 5.7-5.7 2.1 2.1-5.7z"/></svg></span><span data-de="Abseits von Studium und Beruf">Outside work and study</span></h2>
+      <ul class="interest-grid">
+        <li class="interest-card tone-purple"><span class="section-icon tone-purple"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11.9 12.1 4.514-4.514" />
+  <path d="M20.1 2.3a1 1 0 0 0-1.4 0l-1.114 1.114A2 2 0 0 0 17 4.828v1.344a2 2 0 0 1-.586 1.414A2 2 0 0 1 17.828 7h1.344a2 2 0 0 0 1.414-.586L21.7 5.3a1 1 0 0 0 0-1.4z" />
+  <path d="m6 16 2 2" />
+  <path d="M8.23 9.85A3 3 0 0 1 11 8a5 5 0 0 1 5 5 3 3 0 0 1-1.85 2.77l-.92.38A2 2 0 0 0 12 18a4 4 0 0 1-4 4 6 6 0 0 1-6-6 4 4 0 0 1 4-4 2 2 0 0 0 1.85-1.23z" /></svg></span><span data-de="Klassische Gitarre &amp; E-Gitarre">Classical &amp; electric guitar</span></li>
+        <li class="interest-card tone-blue"><span class="section-icon tone-blue"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.925 15.271A9 9 0 0 0 6.636 4.636L4.775 6.497a6 6 0 0 0 0 8.486l.267.267a.5.5 0 0 1 0 .707l-2.416 2.416a1 1 0 1 0 3.001 3l2.42-2.422a.5.5 0 0 1 .708 0l.267.267a6 6 0 0 0 6.03 1.487" />
+  <path d="M3.79 7.79 14 18" />
+  <circle cx="18" cy="18" r="4" /></svg></span><span data-de="Tischtennis">Table tennis</span></li>
+        <li class="interest-card tone-rose"><span class="section-icon tone-rose"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(32 12 12)"><path d="M9 15 6 4c1.8-1 3.8-1.4 6-1.4s4.2.4 6 1.4l-3 11H9Zm0 0v2.2a3 3 0 0 0 6 0V15M10 3l.7 12m3.3-12-.7 12M7.4 9h9.2"/></g></svg></span><span data-de="Badminton">Badminton</span></li>
+        <li class="interest-card tone-teal"><span class="section-icon tone-teal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="17" r="4"/><circle cx="19" cy="17" r="4"/><path d="m5 17 4-9 5 9H5m9 0 3-12h3m-12 3h4m5 0 2 9"/></svg></span><span data-de="Radfahren">Cycling</span></li>
+        <li class="interest-card tone-amber"><span class="section-icon tone-amber"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 21h8" />
+  <path d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z" /></svg></span><span data-de="Schreiben">Writing</span></li>
+        <li class="interest-card tone-blue"><span class="section-icon tone-blue"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z" />
+  <circle cx="12" cy="13" r="3" /></svg></span><span data-de="Fotografie">Photography</span></li>
+        <li class="interest-card tone-amber">
+          <span class="section-icon tone-amber"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21h14M7 18h10l1-2-2-2c2-3 1-7-2-9l-3-2v3L6 10l2 3 4-2c0 3-2 5-5 7z"/><path d="M12 8h.01"/></svg></span>
+          <span data-de="Schach">Chess</span>
+        </li>
+      </ul>
+      <div class="record-player">
+        <h3 data-de="Was ich höre">What I listen to</h3>
+        <fieldset class="record-picker">
+          <legend class="record-legend" data-de="Plattenseite wählen">Choose a record side</legend>
+          <input type="radio" name="record-side" id="record-rock" checked>
+          <label for="record-rock"><span aria-hidden="true">A</span><span>Rock ’n’ roll</span></label>
+          <input type="radio" name="record-side" id="record-classical">
+          <label for="record-classical"><span aria-hidden="true">B</span><span data-de="Klassik">Classical</span></label>
+          <div class="record-sides">
+            <div class="vinyl" aria-hidden="true"><div class="vinyl-label"><span class="vinyl-a">A</span><span class="vinyl-b">B</span></div></div>
+            <div class="record-rock">
+              <h4 data-de="Von meiner Posterwand">From my poster wall</h4>
+              <ul class="tags">
+                <li>Led Zeppelin</li><li>Pink Floyd</li><li>Queen</li><li>The Beatles</li>
+                <li>Jimi Hendrix</li><li>Eric Clapton</li><li>Dire Straits</li><li>AC/DC</li><li>Green Day</li>
+                <li>John Mayer</li><li>Linkin Park</li><li>Bon Jovi</li><li>Billy Joel</li>
+                <li>Eagles</li><li>Red Hot Chili Peppers</li><li>Alter Bridge</li>
+              </ul>
+            </div>
+            <div class="record-classical">
+              <h4 data-de="Klassische Musik">Classical music</h4>
+              <ul class="tags"><li>Francisco Tárrega</li><li>Johann Sebastian Bach</li><li>Fernando Sor</li><li>Mauro Giuliani</li><li>Isaac Albéniz</li><li>Heitor Villa-Lobos</li><li>Agustín Barrios</li><li>Niccolò Paganini</li><li>Antonio Vivaldi</li></ul>
+            </div>
+          </div>
+        </fieldset>
+      </div>
+      <div class="screen-list" id="movies-series">
+        <h3 data-de="Was ich gerne schaue">What I watch</h3>
+        <p class="screen-note" data-de="Ein paar Favoriten, nicht meine ganze Watchlist.">A few favourites, not my whole watchlist.</p>
+        <ul class="screen-favourites">
+          <li class="tone-blue"><strong data-de="Detektivgeschichten">Detective stories</strong><span>Sherlock</span></li>
+          <li class="tone-teal"><strong data-de="Spionage">Espionage</strong><span>James Bond (007)</span></li>
+          <li class="tone-amber"><strong data-de="Krimidrama">Crime drama</strong><span>Breaking Bad</span></li>
+          <li class="tone-purple"><strong data-de="Science-Fiction-Mystery">Sci-fi mystery</strong><span>Dark</span></li>
+        </ul>
+      </div>
+    </section>
+    <section id="contact">
+      <h2 data-de="Kontakt">Get in touch</h2>
+      <p class="prose" data-de="Ich freue mich auf den Austausch über angewandte Data Science, industrielle Datenanalyse und mögliche Forschungskooperationen.">I’d love to connect and exchange ideas about applied data science, industrial analytics, or research collaborations.</p>
+      <div class="actions"><a class="button primary" href="mailto:anishbiswas53@gmail.com" data-de="E-Mail schreiben">Email me</a><a class="button" href="assets/CV_Anish_Biswas_EN.pdf" download data-de="Lebenslauf herunterladen" id="cv-download" data-cv-download>Download CV</a></div>
+      <ul class="contact-links"><li><a href="mailto:anishbiswas53@gmail.com" aria-label="Email" data-de-label="E-Mail"><svg width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 5h18v14H3z M3 6l9 7 9-7"></path></svg><span data-de="E-Mail">Email</span></a></li><li><a href="https://github.com/anish-dev21" aria-label="GitHub" data-de-label="GitHub"><img src="assets/icons/github.svg" width="16" height="16" alt=""><span data-de="GitHub">GitHub</span></a></li><li><a href="https://www.linkedin.com/in/anish-dev21/" aria-label="LinkedIn" data-de-label="LinkedIn"><svg width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 3h18v18H3z M8 10v7m0-10h.01m4 10v-7m0 3c0-4 5-4 5 0v4"></path></svg><span data-de="LinkedIn">LinkedIn</span></a></li><li><a href="https://scholar.google.de/citations?user=EtWW1tMAAAAJ&amp;hl=de&amp;oi=sra" aria-label="Google Scholar" data-de-label="Google Scholar"><svg width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 9l10-6 10 6-10 6z M6 12v5c3 3 9 3 12 0v-5m4-3v8"></path></svg><span data-de="Google Scholar">Google Scholar</span></a></li></ul></section>
+  </main>
+  <aside class="account-rail" aria-label="Social profiles" data-de-label="Online-Profile">
+    <a href="https://github.com/anish-dev21" aria-label="GitHub" title="GitHub" data-de-label="GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></a>
+    <a href="https://www.linkedin.com/in/anish-dev21/" aria-label="LinkedIn" title="LinkedIn" data-de-label="LinkedIn"><svg width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 3h18v18H3z M8 10v7m0-10h.01m4 10v-7m0 3c0-4 5-4 5 0v4"></path></svg></a>
+    <a href="https://scholar.google.de/citations?user=EtWW1tMAAAAJ&amp;hl=de&amp;oi=sra" aria-label="Google Scholar" title="Google Scholar" data-de-label="Google Scholar"><svg width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 9l10-6 10 6-10 6z M6 12v5c3 3 9 3 12 0v-5m4-3v8"></path></svg></a>
+  </aside>
+  <footer class="shell footer"><a href="#top" data-de="Zum Seitenanfang ↑">Back to top ↑</a><small>© 2026 Anish Biswas</small><div><a href="./impressum.html" data-de="Impressum">Legal notice</a> <a href="./datenschutz.html" data-de="Datenschutz">Privacy policy</a></div><ul class="footer-links"><li><a href="mailto:anishbiswas53@gmail.com" aria-label="Email" data-de-label="E-Mail"><svg width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 5h18v14H3z M3 6l9 7 9-7"></path></svg><span data-de="E-Mail">Email</span></a></li><li><a href="https://github.com/anish-dev21" aria-label="GitHub" data-de-label="GitHub"><img src="assets/icons/github.svg" width="16" height="16" alt=""><span data-de="GitHub">GitHub</span></a></li><li><a href="https://www.linkedin.com/in/anish-dev21/" aria-label="LinkedIn" data-de-label="LinkedIn"><svg width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 3h18v18H3z M8 10v7m0-10h.01m4 10v-7m0 3c0-4 5-4 5 0v4"></path></svg><span data-de="LinkedIn">LinkedIn</span></a></li><li><a href="https://scholar.google.de/citations?user=EtWW1tMAAAAJ&amp;hl=de&amp;oi=sra" aria-label="Google Scholar" data-de-label="Google Scholar"><svg width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 9l10-6 10 6-10 6z M6 12v5c3 3 9 3 12 0v-5m4-3v8"></path></svg><span data-de="Google Scholar">Google Scholar</span></a></li></ul></footer>
+</body>
+</html>
