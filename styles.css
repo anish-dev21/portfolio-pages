@@ -296,7 +296,7 @@ body:has(.account-rail) .footer { padding-bottom: 4.5rem; }
   --accent: #88b9ff;
   --on-accent: #071524;
 }
-:root[data-theme="dark"] .developer-mark { background: #0b5fd1; color: #fff; }
+:root[data-theme="dark"] .developer-mark { background: #fff; color: #0b5fd1; }
 :root[data-theme="dark"] .school img,
 :root[data-theme="dark"] .employer img { background: #fff; }
 :root[data-theme="dark"] img[src="assets/icons/github.svg"] { filter: invert(1); }
