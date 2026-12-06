@@ -46,23 +46,6 @@ section { padding-block: var(--s5); border-bottom: 1px solid var(--line); }
 .hero .actions { justify-content: center; }
 .identity { margin-bottom: var(--s3); color: var(--accent); font-weight: 650; }
 .identity span { color: var(--muted); font-weight: 450; }
-.hero .location-journey {
-  display: flex;
-  align-items: center;
-  gap: clamp(.4rem, 1.8vw, .8rem);
-  width: fit-content;
-  max-width: 100%;
-  margin: -1rem auto var(--s3);
-  padding: .5rem .8rem;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  background: var(--surface);
-}
-.location-stop { display: grid; gap: .15rem; line-height: 1.1; text-align: left; }
-.location-stop small { color: var(--muted); font-size: .62rem; font-weight: 650; letter-spacing: .08em; text-transform: uppercase; }
-.location-stop strong { color: var(--ink); font-size: .82rem; font-weight: 650; }
-.location-stop--current strong { color: var(--accent); }
-.location-arrow { color: var(--accent); font-size: .9rem; }
 .intro { margin-top: var(--s3); max-width: 44rem; font-size: clamp(1rem, .95rem + .35vw, 1.2rem); }
 .actions { display: flex; flex-wrap: wrap; gap: var(--s1); margin-top: var(--s3); }
 .button { display: inline-flex; gap: .6rem; align-items: center; min-height: 2.75rem; padding: .5rem .95rem; border: 1px solid var(--line); border-radius: var(--radius); color: var(--ink); font-size: .95rem; font-weight: 650; text-decoration: none; }
