@@ -59,12 +59,11 @@ section { padding-block: var(--s5); border-bottom: 1px solid var(--line); }
 .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: var(--s2); }
 .card { display: grid; align-content: start; gap: .75rem; padding: var(--s3); border: 1px solid var(--line); border-radius: var(--radius); }
 .card > a { justify-self: start; font-size: .92rem; font-weight: 650; }
-.tags, .contact-links { list-style: none; padding: 0; }
+.tags { list-style: none; padding: 0; }
 .tags { display: flex; flex-wrap: wrap; gap: .4rem; }
 .tags li { border-radius: .3rem; padding: .18rem .5rem; background: var(--surface); color: var(--muted); font-size: .83rem; }
 .skills { display: grid; gap: var(--s2); }
 .skills dt { font-weight: 700; margin-bottom: var(--s1); }
-.contact-links { display: flex; flex-wrap: wrap; gap: var(--s2); margin-top: var(--s2); }
 .footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--s2); padding-block: var(--s3); font-size: .88rem; }
 .footer small { font-size: inherit; color: var(--muted); }
 .footer div { display: flex; gap: var(--s2); }
@@ -105,10 +104,10 @@ nav a[aria-current]::after { transform: scaleX(1); }
 .card:hover, .card:focus-within { border-color: var(--accent); translate: 0 -3px; }
 .card > a::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius); }
 .card:focus-within { outline: 2px solid var(--accent); outline-offset: 3px; }
-.tags li, .contact-links a, .footer-links a { display: inline-flex; align-items: center; gap: .35rem; }
+.tags li, .footer-links a { display: inline-flex; align-items: center; gap: .35rem; }
 .tags li { transition: scale 150ms ease; }
 .tags li:hover { scale: 1.04; }
-.tags img, .contact-links img, .footer-links img { opacity: .8; }
+.tags img, .footer-links img { opacity: .8; }
 .footer-links { width: 100%; list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s1) var(--s2); }
 @media (min-width: 62rem) {
   :root { --header: 4.25rem; }
