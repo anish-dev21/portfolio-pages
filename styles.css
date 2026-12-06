@@ -62,8 +62,6 @@ section { padding-block: var(--s5); border-bottom: 1px solid var(--line); }
 .tags { list-style: none; padding: 0; }
 .tags { display: flex; flex-wrap: wrap; gap: .4rem; }
 .tags li { border-radius: .3rem; padding: .18rem .5rem; background: var(--surface); color: var(--muted); font-size: .83rem; }
-.skills { display: grid; gap: var(--s2); }
-.skills dt { font-weight: 700; margin-bottom: var(--s1); }
 .footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: var(--s2); padding-block: var(--s3); font-size: .88rem; }
 .footer small { font-size: inherit; color: var(--muted); }
 .footer div { display: flex; gap: var(--s2); }
@@ -72,7 +70,6 @@ section { padding-block: var(--s5); border-bottom: 1px solid var(--line); }
 .legal p { margin-top: var(--s2); }
 @media (min-width: 45rem) {
   .hero h1 { max-width: none; }
-  .skills > div { display: grid; grid-template-columns: 8rem 1fr; gap: var(--s2); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -344,8 +341,7 @@ body:has(.account-rail) .footer { padding-bottom: 4.5rem; }
 :root[data-theme="dark"] .tone-teal { --tint: #11251b; --tint-ink: #8bcfa8; }
 :root[data-theme="dark"] .tone-amber { --tint: #2b2113; --tint-ink: #e7bb78; }
 :root[data-theme="dark"] .tone-rose { --tint: #2c1721; --tint-ink: #f4a8c3; }
-.illustrated-heading,
-.skill-group dt { display: flex; align-items: center; gap: .65rem; }
+.illustrated-heading { display: flex; align-items: center; gap: .65rem; }
 .section-icon {
   display: inline-grid;
   place-items: center;
@@ -356,16 +352,7 @@ body:has(.account-rail) .footer { padding-bottom: 4.5rem; }
   color: var(--tint-ink);
   background: var(--tint);
 }
-.skill-group dt .section-icon { width: 2rem; height: 2rem; }
-.skill-group dt .section-icon svg { width: 1.1rem; height: 1.1rem; }
-.skill-group .tags li,
 .language-group .tags li { color: var(--tint-ink); background: var(--tint); }
-:root[data-theme="dark"] .skill-group .tags img {
-  background: #e5e9f0;
-  border-radius: .18rem;
-  padding: .08rem;
-}
-#skills .skills { max-width: 64rem; }
 #languages .language-group > h3 { margin: 0 0 .75rem; font-size: 1.2rem; }
 #languages .language-group h4 { margin: 0; font-size: 1.08rem; line-height: 1.35; }
 #languages .education-card { border-top: 3px solid var(--tint); }
